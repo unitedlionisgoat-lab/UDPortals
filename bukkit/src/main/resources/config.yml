@@ -1,0 +1,15 @@
+cooldown-millis: 1500
+messages:
+  prefix: "&6UDPortals &8> &f"
+  no-permission: "&cYou do not have permission."
+  wand-name: "&dUDPortals Wand"
+  pos1: "&aFirst corner set at &f%x% %y% %z%&a."
+  pos2: "&aSecond corner set at &f%x% %y% %z%&a."
+  need-selection: "&cSelect both corners first with /portal wand."
+  different-worlds: "&cBoth portal corners must be in the same world."
+  portal-created: "&aPortal &f%id% &ahas been created."
+  portal-removed: "&aPortal &f%id% &ahas been removed."
+  reloaded: "&aConfiguration and portals reloaded."
+  unknown-portal: "&cThat portal does not exist."
+  usage: "&e/portal wand &7| &e/portal create <id> <world|command|playercommand|server> <value...> &7| &e/portal remove <id> &7| &e/portal list &7| &e/portal reload"
+portals: {}

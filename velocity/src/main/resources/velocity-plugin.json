@@ -1,0 +1,8 @@
+{
+  "id": "udportals",
+  "name": "UDPortals",
+  "version": "1.0.0",
+  "description": "Velocity companion for UDPortals server-switch portals.",
+  "authors": ["UDPortals"],
+  "main": "com.udportals.velocity.UDPortalsVelocityPlugin"
+}

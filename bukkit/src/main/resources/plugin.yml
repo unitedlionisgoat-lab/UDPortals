@@ -1,0 +1,19 @@
+name: UDPortals
+version: 1.0.0
+main: com.udportals.bukkit.UDPortalsPlugin
+api-version: '1.21'
+folia-supported: true
+author: UDPortals
+description: Custom region portals with world, command, player-command, and Velocity server actions.
+commands:
+  portal:
+    description: Manage UDPortals.
+    usage: /portal
+    aliases: [udportals, udp]
+permissions:
+  udportals.admin:
+    description: Allows managing all portals.
+    default: op
+  udportals.use:
+    description: Allows using portals.
+    default: true
